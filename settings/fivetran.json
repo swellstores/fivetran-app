@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Fivetran",
-  "description": "Stream store data to a Fivetran Webhooks connector. In Fivetran, add a Webhooks connector and paste its URL below. After saving, choose Test connection to send a test event to the connector. Then start backfills to send existing records.",
+  "description": "Stream store data to a Fivetran Webhooks connector. To send existing records, start backfills from Fivetran in the dashboard sidebar.",
   "actions": [
     {
       "id": "test_connection",
@@ -18,13 +18,13 @@
       "type": "short_text",
       "required": true,
       "placeholder": "https://webhooks.fivetran.com/webhooks/...",
-      "description": "The URL of your Fivetran Webhooks connector (shown in the connector setup form)"
+      "description": "Shown in the setup form of your Fivetran Webhooks connector"
     },
     {
       "id": "signing_secret",
       "label": "Signing secret",
       "type": "secret",
-      "description": "Optional. Signs each request with HMAC SHA-256. Use the same secret in the connector's signature validation settings."
+      "description": "Signs each request with HMAC SHA-256. Use the same secret in the connector's signature validation settings."
     },
     {
       "type": "field_row",
@@ -116,7 +116,7 @@
       "type": "boolean",
       "ui": "toggle",
       "default": true,
-      "description": "Send a row with event \"deleted\" when a record is deleted"
+      "description": "Sent as a row with event \"deleted\""
     },
     {
       "id": "backfill_page_size",
@@ -125,15 +125,14 @@
       "default": 100,
       "min": 1,
       "max": 500,
-      "description": "Records per request to Fivetran during a backfill. Lower it if requests are too large."
+      "description": "Records per request. Lower it if requests are too large."
     },
     {
       "id": "enabled",
       "label": "Enabled",
       "type": "boolean",
       "ui": "toggle",
-      "default": true,
-      "description": "Turns off all sending without uninstalling the app"
+      "default": true
     }
   ]
 }
