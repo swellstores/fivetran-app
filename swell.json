@@ -13,28 +13,28 @@
 	],
 	"images": [
 		{
-			"id": "setup",
-			"title": "Connected in minutes",
-			"description": "Paste the Webhooks connector URL, optionally a signing secret, and send a test event.",
-			"image_src": "assets/images/1-setup.png"
+			"id": "cover",
+			"title": "Fivetran for Swell",
+			"description": "Orders, customers, products and more, sent to Fivetran as they change and loaded into your data warehouse.",
+			"image_src": "assets/images/1-cover.png"
 		},
 		{
-			"id": "live-sync",
-			"title": "Store changes, streamed live",
-			"description": "Orders, customers, products and more are sent to your Fivetran Webhooks connector as soon as they change.",
-			"image_src": "assets/images/2-live-sync.png"
+			"id": "how-it-works",
+			"title": "From your store to your data warehouse",
+			"description": "Each change is sent to Fivetran with the whole record. Fivetran loads it as one row into the destination you use.",
+			"image_src": "assets/images/2-how-it-works.png"
 		},
 		{
 			"id": "backfills",
-			"title": "Backfill your history",
-			"description": "Send existing records per collection, or all of them in one click.",
+			"title": "Load your past records too",
+			"description": "Send past orders, customers, products and more, one kind at a time or all at once, and see when each one finished.",
 			"image_src": "assets/images/3-backfills.png"
 		},
 		{
-			"id": "backfill-progress",
-			"title": "Progress you can follow",
-			"description": "Each backfill shows records sent and errors.",
-			"image_src": "assets/images/4-backfill-progress.png"
+			"id": "what-to-send",
+			"title": "Choose what to send, and how far back",
+			"description": "Pick from eleven kinds of records, from orders and payments to carts and coupons, and set a start date for past ones.",
+			"image_src": "assets/images/4-what-to-send.png"
 		}
 	]
 }
